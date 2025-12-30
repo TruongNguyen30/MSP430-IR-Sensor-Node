@@ -22,20 +22,20 @@ To ensure measurement accuracy and system safety, please follow these layout rul
     **DO NOT pour GND polygons (Copper pour)** underneath the 220V AC Relay section. 
     * *Reason:* Removing copper in this area prevents high-voltage AC noise coupling into the low-voltage control logic and ensures proper creepage/clearance for safety.
 
-##3D VIEW:
+## 3D VIEW:
 
 <img width="1091" height="603" alt="Screenshot 2025-12-30 153854" src="https://github.com/user-attachments/assets/cd5a0a8f-ddd0-4548-a3c7-8c99fddcfe7e" />
 
 <img width="1074" height="605" alt="Screenshot 2025-12-30 153912" src="https://github.com/user-attachments/assets/9de44a02-7c5a-4947-ab29-fda2995636a0" />
 
-##2D VIEW:
+## 2D VIEW:
 
 <img width="1030" height="603" alt="Screenshot 2025-12-30 153930" src="https://github.com/user-attachments/assets/8a4c0259-ad3c-4e54-bae0-b475a569ff91" />
 
-##TOP LAYER:
+## TOP LAYER:
 
 <img width="1061" height="612" alt="Screenshot 2025-12-30 153947" src="https://github.com/user-attachments/assets/73d0cecc-292f-4e32-be68-70e17f4303d0" />
 
-##BOTTOM LAYER:
+## BOTTOM LAYER:
 
 <img width="1060" height="610" alt="Screenshot 2025-12-30 154000" src="https://github.com/user-attachments/assets/2277a1d4-f6eb-441d-88cd-0564ae1a51c4" />
